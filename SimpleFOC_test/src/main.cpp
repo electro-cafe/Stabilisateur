@@ -30,10 +30,16 @@
 #include <SimpleFOC.h>
 
 // défini quelles pin de l'esp sont dédiées au SPI.
-#define MY_CS 10
-#define MY_SCK 11
-#define MY_MOSI 12
-#define MY_MISO 13
+#define MY_CS 17
+#define MY_SCK 11  // partagé entre les 3 moteurs
+#define MY_MOSI 12 // partagé entre les 3 moteurs
+#define MY_MISO 13 // partagé entre les 3 moteurs
+
+// défini quelles pin de l'esp sont dédiées au driver.
+#define EN 8 // partagé entre les 3 moteurs
+#define MY_In1 18
+#define MY_In2 14
+#define MY_In3 21
 
 // quand on parle d'interuption on fait référence à une pin qui, lorsqu'elle
 // change d'état, va interrompre le programme en cours pour exécuter une
@@ -59,7 +65,7 @@ BLDCMotor motor = BLDCMotor(7);
 // accélérer la rotation du champ magnétique. Le PWM contrôle la vitesse et la
 // tension du moteur
 
-BLDCDriver3PWM driver = BLDCDriver3PWM(9, 5, 6, 8);
+BLDCDriver3PWM driver = BLDCDriver3PWM(MY_In1, MY_In2, MY_In3, EN);
 // Stepper motor & driver instance
 // StepperMotor motor = StepperMotor(50);
 // StepperDriver4PWM driver = StepperDriver4PWM(9, 5, 10, 6,  8);
@@ -179,11 +185,10 @@ void loop() {
   motor.move(target_angle);
 
   // affiche les variables
-  motor
-      .monitor_variables // définie dans setup motor.monitor();
+  motor.monitor_variables; // définie dans setup motor.monitor();
 
-          // user communication
-          command.run();
+  // user communication
+  command.run();
 
   // graphe teleplot
   // Serial.print(">currentPosition:");
