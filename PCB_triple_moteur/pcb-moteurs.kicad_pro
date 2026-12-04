@@ -60,11 +60,11 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.5,
+          "min_clearance": 0.0,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 1,
-          "remove_islands": 0,
+          "remove_islands": 1,
           "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 0.5
         }
@@ -854,7 +854,7 @@
         "uuid": "c4cfdf40-c3b2-4c58-998c-a7d7b70b9691"
       }
     ],
-    "used_designators": "D1-12,#PWR1-93,R1-16,#FLG1-21,J1-10,J12-13,J15-19,R7resistanceLED1-3,U1-8,C1-25,DZ1-2,F1,Q1,L1,H1-4,TP1-3",
+    "used_designators": "D1-12,#PWR1-93,R1-16,#FLG1-21,J1-13,J15-19,R7resistanceLED1-3,U1-8,C1-25,DZ1-2,F1,Q1,L1,H1-4,TP1-3",
     "variants": []
   },
   "sheets": [
