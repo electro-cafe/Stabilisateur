@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.8,
-          "height": 1.6,
-          "width": 1.6
+          "drill": 0.3,
+          "height": 0.5,
+          "width": 0.5
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -60,7 +60,7 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.0,
+          "min_clearance": 0.5,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 1,
@@ -854,13 +854,25 @@
         "uuid": "c4cfdf40-c3b2-4c58-998c-a7d7b70b9691"
       }
     ],
-    "used_designators": "D1-12,#PWR1-93,R1-16,#FLG1-21,J1-13,J15-19,R7resistanceLED1-3,U1-8,C1-25,DZ1-2,F1,Q1,L1,H1-4,TP1-3",
+    "used_designators": "#PWR1-118,D1-15,J1-13,J15-19,R1-23,#FLG1-22,U1-8,R7resistanceLED1-5,C1-37,DZ1-2,F1,Q1,L1,H1-4,TP1-3",
     "variants": []
   },
   "sheets": [
     [
       "c4cfdf40-c3b2-4c58-998c-a7d7b70b9691",
       "pcb-moteurs"
+    ],
+    [
+      "c660734e-b3d5-4f95-9cc6-f5c15c9989cc",
+      "Driver"
+    ],
+    [
+      "d852ef86-a926-4b94-9b10-0fcb0daf2980",
+      "Driver1"
+    ],
+    [
+      "a05decf8-df8a-4e63-8c9e-b8dca1547465",
+      "Driver2"
     ]
   ],
   "text_variables": {},
